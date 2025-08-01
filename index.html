@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>您的姓名 (Your Name)</title>
+    <style>
+        body {
+            font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+        
+        .header {
+            margin-bottom: 30px;
+        }
+        
+        .name {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .title {
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #34495e;
+        }
+        
+        .affiliation {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        
+        .contact {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        
+        .links {
+            margin: 20px 0;
+        }
+        
+        .links a {
+            color: #3498db;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+        
+        .links a:hover {
+            text-decoration: underline;
+        }
+        
+        .section {
+            margin: 30px 0;
+        }
+        
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2c3e50;
+            border-bottom: 1px solid #ecf0f1;
+            padding-bottom: 5px;
+        }
+        
+        .bio {
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+        
+        .news-item {
+            margin-bottom: 10px;
+            padding: 8px 0;
+        }
+        
+        .news-date {
+            color: #e74c3c;
+            font-weight: bold;
+            display: inline-block;
+            width: 80px;
+        }
+        
+        .publication {
+            margin-bottom: 25px;
+            padding: 15px 0;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        
+        .pub-title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+        
+        .pub-authors {
+            margin-bottom: 5px;
+            color: #34495e;
+        }
+        
+        .pub-venue {
+            font-style: italic;
+            color: #7f8c8d;
+            margin-bottom: 8px;
+        }
+        
+        .pub-links a {
+            color: #3498db;
+            text-decoration: none;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+        
+        .pub-links a:hover {
+            text-decoration: underline;
+        }
+        
+        .pub-description {
+            margin-top: 8px;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.4;
+        }
+        
+        .profile-section {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .profile-text {
+            flex: 1;
+        }
+        
+        .profile-image {
+            width: 200px;
+            height: 250px;
+            background-color: #ecf0f1;
+            border: 1px solid #bdc3c7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7f8c8d;
+            font-size: 14px;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .profile-section {
+                flex-direction: column;
+            }
+            
+            .profile-image {
+                width: 100%;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="profile-section">
+            <div class="profile-text">
+                <div class="name">您的姓名 (Your Name)</div>
+                <div class="title">职位/学位</div>
+                <div class="affiliation"><a href="#">您的大学/机构</a>, <a href="#">学院/部门</a></div>
+                <div class="affiliation">中文机构名称</div>
+                <div class="affiliation">研究组成员 (<a href="#">研究组名称</a>)</div>
+                <div class="contact">Email: yourname at institution dot edu dot cn</div>
+                <div class="contact">Office: 办公室地址</div>
+            </div>
+            <div class="profile-image">
+                请在此处<br>添加您的照片
+            </div>
+        </div>
+        
+        <div class="links">
+            <a href="mailto:your.email@institution.edu">Email</a> /
+            <a href="#">Google Scholar</a> /
+            <a href="#">GitHub</a> /
+            <a href="#">Twitter</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Bio.</div>
+        <div class="bio">
+            在此处写您的个人简介。包括您的教育背景、研究经历、主要成就等。可以分为几个段落来描述您的学术历程和研究兴趣。
+        </div>
+        <div class="bio">
+            我的研究兴趣包括：计算机视觉、机器学习、人工智能等领域。目前专注于某某方向的研究，包括具体的研究内容和应用。
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Join Us.</div>
+        <div class="bio">
+            我正在寻找有志于从事相关研究的学生和实习生。如果您对以上研究领域感兴趣，欢迎联系我。
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">News</div>
+        <div class="news-item">
+            <span class="news-date">[2025.01]</span>
+            论文被某会议接收。
+        </div>
+        <div class="news-item">
+            <span class="news-date">[2024.12]</span>
+            受邀在某会议做报告。
+        </div>
+        <div class="news-item">
+            <span class="news-date">[2024.09]</span>
+            获得某项奖励或荣誉。
+        </div>
+        <div class="news-item">
+            <span class="news-date">[2024.07]</span>
+            加入某研究项目或团队。
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Publications</div>
+        <div style="font-style: italic; margin-bottom: 20px; color: #7f8c8d;">
+            *=equal contribution, #=corresponding author
+        </div>
+        
+        <div class="publication">
+            <div class="pub-title">您的论文标题</div>
+            <div class="pub-authors">
+                作者1, <strong>您的姓名</strong>, 作者3, 作者4
+            </div>
+            <div class="pub-venue">会议名称, 年份</div>
+            <div class="pub-links">
+                <a href="#">arXiv</a> /
+                <a href="#">code</a> /
+                <a href="#">project</a>
+            </div>
+            <div class="pub-description">
+                论文的简要描述，包括主要贡献和创新点。
+            </div>
+        </div>
+
+        <div class="publication">
+            <div class="pub-title">另一篇论文标题</div>
+            <div class="pub-authors">
+                作者1*, <strong>您的姓名</strong>*, 作者3, 作者4
+            </div>
+            <div class="pub-venue">期刊名称, 年份</div>
+            <div class="pub-links">
+                <a href="#">paper</a> /
+                <a href="#">arXiv</a> /
+                <a href="#">code</a> /
+                <a href="#">dataset</a>
+            </div>
+            <div class="pub-description">
+                这篇论文的主要贡献和研究内容描述。
+            </div>
+        </div>
+
+        <div class="publication">
+            <div class="pub-title">第三篇论文标题</div>
+            <div class="pub-authors">
+                <strong>您的姓名</strong>, 作者2, 作者3, 作者4#
+            </div>
+            <div class="pub-venue">会议名称, 年份 (Oral Presentation)</div>
+            <div class="pub-links">
+                <a href="#">project</a> /
+                <a href="#">paper</a> /
+                <a href="#">code</a>
+            </div>
+            <div class="pub-description">
+                描述这篇论文的研究背景、方法和结果。
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Academic Service</div>
+        <div style="margin-bottom: 15px;">
+            <strong>Conference reviewer:</strong>
+            <ul style="margin-top: 5px;">
+                <li>IEEE Conference on Computer Vision and Pattern Recognition (CVPR)</li>
+                <li>IEEE International Conference on Computer Vision (ICCV)</li>
+                <li>European Conference on Computer Vision (ECCV)</li>
+                <li>Conference on Neural Information Processing Systems (NeurIPS)</li>
+                <li>International Conference on Learning Representations (ICLR)</li>
+            </ul>
+        </div>
+        <div style="margin-bottom: 15px;">
+            <strong>Journal reviewer:</strong>
+            <ul style="margin-top: 5px;">
+                <li>International Journal of Computer Vision (IJCV)</li>
+                <li>Computer Vision and Image Understanding (CVIU)</li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #ecf0f1; text-align: center; color: #7f8c8d; font-size: 12px;">
+        © 2025 您的姓名. 网页模板参考自 <a href="https://people.eecs.berkeley.edu/~barron/" style="color: #7f8c8d;">Jon Barron</a>
+    </div>
+</body>
+</html>
